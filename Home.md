@@ -32,3 +32,13 @@ By now it should look something similar to this:
 If asked to replace, select Yes.
 
 If you have a fast download server, go back into the .zip file and this time, open up the "fastdl" folder. Then, upload the files onto your fast download server. The directory names inside the "fastdl" folder should already tell you where they need to go.
+
+**Maps**
+
+After the models, materials, and the sounds, the maps come next. Because of the large size of the majority of the maps, the "gameserver" and the "fastdl" folders of the maps have been separated into two different .zip files.
+
+Extract the maps from here onto your game server, and extract the maps from [here](http://www.mediafire.com/download/btcqep5759h8vys/sf2_maps.zip) onto your fast download server. Download the ones that you need and extract them to their correct directories.
+
+**NOTE: IN ORDER FOR SF2 TO PROPERLY RUN YOUR MAP MUST HAVE A .NAV FILE!**
+
+When all of that is done, it's time to move on to the final step: preparing the server files themselves.
