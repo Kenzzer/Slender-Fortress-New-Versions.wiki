@@ -43,7 +43,7 @@ Extract the maps from here onto your game server, and extract the maps from [her
 
 When all of that is done, it's time to move on to the final step: preparing the server files themselves.
 
-**### Step three: Server preparation**
+### **Step three: Server preparation**
 
 So you've installed the server plugin files and the custom content and everything, but now you have to configure your server to actually work with the plugin itself.
 
