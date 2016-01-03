@@ -28,3 +28,7 @@ Download the models, materials, and the sounds [here](https://bitbucket.org/KitR
 
 By now it should look something similar to this:
 ![](https://camo.githubusercontent.com/775583878e1880e800f43b729748b1f207432c84/687474703a2f2f692e696d6775722e636f6d2f53327262556f312e706e67)
+
+If asked to replace, select Yes.
+
+If you have a fast download server, go back into the .zip file and this time, open up the "fastdl" folder. Then, upload the files onto your fast download server. The directory names inside the "fastdl" folder should already tell you where they need to go.
