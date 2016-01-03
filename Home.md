@@ -14,3 +14,5 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 * [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
 * [SourcePawn Navmesh](https://github.com/KitRifty/sourcepawn-navmesh)
 
+**Plugin files**
+Download the plugin files from the latest release [here](https://github.com/Benoist3012/Slender-Fortress-New-Versions/releases), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
