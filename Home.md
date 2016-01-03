@@ -21,3 +21,10 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 Download the plugin files from the latest release [here](https://github.com/Benoist3012/Slender-Fortress-New-Versions/releases), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
 
 ## **Step two: Custom content**
+
+Models, materials, and sounds
+
+Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
+
+By now it should look something similar to this:
+![](https://camo.githubusercontent.com/775583878e1880e800f43b729748b1f207432c84/687474703a2f2f692e696d6775722e636f6d2f53327262556f312e706e67)
