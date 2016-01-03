@@ -1,5 +1,7 @@
 Welcome to the Slender-Fortress-New-Versions wiki!
 
+Note: this wiki is a copy of the old one, with hyperlink updated.
+
 This tutorial will help guide you through the steps in installing the Slender Fortress gamemode files, including the SourceMod files, required extensions, and extracting the models and materials.
 
 This tutorial will assume that you have already had at least some experience in installing files into servers.
