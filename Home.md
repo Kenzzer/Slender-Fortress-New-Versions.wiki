@@ -22,7 +22,7 @@ Download the plugin files from the latest release [here](https://github.com/Beno
 
 ## **Step two: Custom content**
 
-Models, materials, and sounds
+**Models, materials, and sounds**
 
 Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
 
