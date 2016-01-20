@@ -12,7 +12,7 @@ This tutorial will assume that you have already had at least some experience in 
 Before anything, Slender Fortress does require a fairly short number of extensions. Make sure that your server has each of these extensions updated and running, or else Slender Fortress will not run!
 
 * [TF2Items](https://builds.limetech.org/?p=tf2items)
-* [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630?t=170630)
+* [SteamWorks](http://users.alliedmods.net/~kyles/builds/SteamWorks/)
 * [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
 * [SourcePawn Navmesh](https://github.com/KitRifty/sourcepawn-navmesh)
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes) (This extension is actually used in a minor part of the code I will try to remove as soon as possible)
