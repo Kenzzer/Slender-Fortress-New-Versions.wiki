@@ -14,7 +14,7 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 * [TF2Items](https://builds.limetech.org/?p=tf2items)
 * [SteamWorks(recommanded)](http://users.alliedmods.net/~kyles/builds/SteamWorks/) OR [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630)
 * [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
-* [SourcePawn Navmesh](https://github.com/KitRifty/sourcepawn-navmesh)
+* [SourcePawn Navmesh](https://github.com/Benoist3012/sourcepawn-navmesh)
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes) (This extension is actually used in a minor part of the code I will try to remove as soon as possible)
 
 **Plugin files**
