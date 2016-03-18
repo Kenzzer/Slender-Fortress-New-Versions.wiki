@@ -73,9 +73,13 @@ Though, sometimes TF2 updates can actually "break" some parts of the gamemode, r
 
 **Gamedata maintenance**
 
-Because Slender Fortress uses its own gamedata and offsets, it is susceptible to breaking on TF2 updates that change the offsets around, rendering the offsets you have unusable. If in the case that this does happen (which will be fairly obvious), then I recommend checking out this website to get the correct offsets. It might take some time for the offsets on the website to update after the TF2 update has been released, but if in the case that it has updated recently, search for the name each offset is associated with on that page, and chances are you will find the updated offset. The only offsets to look out for (as of the writing of this text) are:
+Because Slender Fortress uses its own gamedata and offsets, it is susceptible to breaking on TF2 updates that change the offsets/signatures around, rendering the offsets/signatures you have unusable. If in the case that this does happen (which will be fairly obvious), thanks to open an issue in the report section, or contact me on [Steam](http://steamcommunity.com/id/Benoist3012).
+The mod will print you an error on the server console if one of these offsets/signtures break.
 
 * CTFPlayer::WantsLagCompensationOnEntity
+* CTFPlayer::PlaySpecificSequence
+* CTFPlayer::EquipWearable
+* CBaseEntity::ShouldTransmit
 
 (Actually this offset is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
 #### **Conclusion**
