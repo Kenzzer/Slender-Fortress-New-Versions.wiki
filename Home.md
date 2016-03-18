@@ -81,7 +81,7 @@ The mod will print you an error on the server console if one of these offsets/si
 * CTFPlayer::EquipWearable
 * CBaseEntity::ShouldTransmit
 
-(Actually this offset is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
+(Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
 #### **Conclusion**
 
 And that's all there is to it! You can add in additional plugins along with Slender Fortress if you want to spice up some fun in the BLU team, add visual enhancements, or some other things you think would be necessary. The gamemode should be playable right out of the box, so once your server is up and running, change it to a Slender Fortress map and everything else should flow from there.
