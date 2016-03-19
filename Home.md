@@ -16,6 +16,7 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 * [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
 * [SourcePawn Navmesh](https://github.com/Benoist3012/sourcepawn-navmesh)
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes) (This extension is actually used in a minor part of the code I will try to remove as soon as possible)
+* (Optional)[Send Proxy Manager](https://github.com/akowald/sendproxy/releases) - Installing this extension will remove the "jelly" movements if you are close of the boss's hitbox.
 
 **Plugin files**
 
