@@ -16,7 +16,7 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 * [SourcePawn Navmesh](https://github.com/Benoist3012/sourcepawn-navmesh)
 * [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
 * (Optional)[SteamWorks(recommanded)](http://users.alliedmods.net/~kyles/builds/SteamWorks/) OR [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630) -Installing this extension will override the game description to "Slender Fortress" in server browser.
-* (Optional)[Send Proxy Manager](https://github.com/akowald/sendproxy/releases) - Installing this extension will remove the "jelly" movements if you are close of the boss's hitbox.
+* (Optional)[Send Proxy Manager](https://github.com/akowald/sendproxy/releases) - Installing this extension will remove the "jelly" movements if you are inside of the boss's hitbox.
 
 **Plugin files**
 
