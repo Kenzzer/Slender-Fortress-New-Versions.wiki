@@ -77,12 +77,17 @@ Though, sometimes TF2 updates can actually "break" some parts of the gamemode, r
 Because Slender Fortress uses its own gamedata, it is susceptible to breaking on TF2 updates that change the offsets/signatures around, rendering the offsets/signatures you have unusable. If in the case that this does happen (which will be fairly obvious), thanks to open an issue in the report section, or [contact me on Steam](http://steamcommunity.com/id/Benoist3012).
 The mod will print you an error on the server console if one of these offsets/signatures break.
 
+Offset:
 * CTFPlayer::WantsLagCompensationOnEntity
+
+Signatures:
 * CTFPlayer::PlaySpecificSequence
 * CTFPlayer::EquipWearable
 * CBaseEntity::ShouldTransmit
 
 (Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
+If you know how to do it you can update the offsets with this [website](https://asherkin.github.io/vtable/)
+Sadly if a signature is broken, you have to make an issue or contact me on [steam](http://steamcommunity.com/id/Benoist3012).
 #### **Conclusion**
 
 And that's all there is to it! You can add in additional plugins along with Slender Fortress if you want to spice up some fun in the BLU team, add visual enhancements, or some other things you think would be necessary. The gamemode should be playable right out of the box, so once your server is up and running, change it to a Slender Fortress map and everything else should flow from there.
