@@ -77,12 +77,12 @@ Though, sometimes TF2 updates can actually "break" some parts of the gamemode, r
 Because Slender Fortress uses its own gamedata, it is susceptible to breaking on TF2 updates that change the offsets/signatures around, rendering the offsets/signatures you have unusable. If in the case that this does happen (which will be fairly obvious), thanks to open an issue in the report section, or [contact me on Steam](http://steamcommunity.com/id/Benoist3012).
 The mod will print you an error on the server console if one of these offsets/signatures break.
 
-Offset:
+Offsets:
 * CTFPlayer::WantsLagCompensationOnEntity
 * CTFPlayer::EquipWearable
 * CBaseEntity::ShouldTransmit
 
-Signatures:
+Signature:
 * CTFPlayer::PlaySpecificSequence
 
 (Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
