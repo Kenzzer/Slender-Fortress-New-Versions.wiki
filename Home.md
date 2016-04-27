@@ -79,11 +79,11 @@ The mod will print you an error on the server console if one of these offsets/si
 
 Offset:
 * CTFPlayer::WantsLagCompensationOnEntity
+* CTFPlayer::EquipWearable
+* CBaseEntity::ShouldTransmit
 
 Signatures:
 * CTFPlayer::PlaySpecificSequence
-* CTFPlayer::EquipWearable
-* CBaseEntity::ShouldTransmit
 
 (Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
 If you know how to do it you can update the offsets with this [website](https://asherkin.github.io/vtable/)
