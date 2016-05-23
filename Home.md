@@ -84,6 +84,7 @@ Offsets:
 
 Signature:
 * CTFPlayer::PlaySpecificSequence
+* CBaseTrigger::PointIsWithin
 
 (Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
 If you know how to do it you can update the offsets with this [website](https://asherkin.github.io/vtable/)
