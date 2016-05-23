@@ -82,7 +82,7 @@ Offsets:
 * CTFPlayer::EquipWearable
 * CBaseEntity::ShouldTransmit
 
-Signature:
+Signatures:
 * CTFPlayer::PlaySpecificSequence
 * CBaseTrigger::PointIsWithin
 
