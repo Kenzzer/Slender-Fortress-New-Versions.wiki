@@ -1,16 +1,21 @@
 All the contents listed below are all the console commands and variables that Slender Fortress creates and uses.
 
 # Commands
+Any command that starts with "sm_" can be executed the same way typing it in chat, but make sure that when typing in the command in chat that you replace "sm_" with the "!" or "/" symbol. Otherwise if you're executing it from the console, just leave it as is.
 
+Some commands use parameters in order to be executed properly, so the commands and their required parameters will be listed.
+
+If in doubt about the parameters of a command while in-game, simply type in only the command name and it will print out instructions on how it should be used.
 <table>
 <thead>
 <tr>
 <th align="left">Name</th>
-<th align="center">Arguments</th>
-<th align="left">[Flag acess](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels)</th>
-<th align="center">Description</th>
+<th align="left">Arguments</th>
+<th align="center"><a href="https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels">Acess</a></th>
+<th align="left">Description</th>
 </tr>
 </thead>
+<tbody>
 <tr>
 <td>sm_sf2_bosspack_vote</td>
 <td></td>
@@ -166,3 +171,224 @@ All the contents listed below are all the console commands and variables that Sl
 <td></td>
 <td>Toggle player's sprint (bonded to wheel mouse click by default).</td>
 </tr>
+</tbody>
+</table>
+## Console variables (Cvars)
+The following contents are console variables, which means they cannot be entered as commands in the console or the chat. They have to be either set in the server console, or by using the sm_cvar command.
+
+<table>
+<thead>
+<tr>
+<th align="left">Name</th>
+<th align="right">Default value</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">sf2_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable the Slender Fortress gamemode. This will take effect on map change.</td>
+</tr>
+<tr>
+<td align="left">sf2_slendermapsonly</td>
+<td align="right">1</td>
+<td align="left">Only enable the Slender Fortress gamemode on map names prefixed with "slender_" or "sf2_".</td>
+</tr>
+<tr>
+<td align="left">sf2_gracetime</td>
+<td align="right">30.0</td>
+<td align="left">Duration of grace period.</td>
+</tr>
+<tr>
+<td align="left">sf2_intro_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable maps intro.</td>
+</tr>
+<tr>
+<td align="left">sf2_block_suicide_during_round</td>
+<td align="right">0</td>
+<td align="left">Allow/Disallow players from using suicide commands during round.</td>
+</tr>
+<tr>
+<td align="left">sf2_alltalk</td>
+<td align="right">0</td>
+<td align="left">Allow/Disallow playing team to see waiting team's chat.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_voice_distance</td>
+<td align="right">800.0</td>
+<td align="left">The maximum distance RED can communicate in voice chat. Set to 0 if you want them to be heard at all times.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_voice_scale_blocked</td>
+<td align="right">0.5</td>
+<td align="left">The distance required to hear RED in voice chat will be multiplied by this amount if something is blocking them.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_viewbob_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable player viewbobbing.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_viewbob_hurt_enabled</td>
+<td align="right">0</td>
+<td align="left">Enable/Disable player view tilting when hurt.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_viewbob_sprint_enabled</td>
+<td align="right">0</td>
+<td align="left">Enable/Disable player step viewbobbing when sprinting.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_fakelagcompensation</td>
+<td align="right">0</td>
+<td align="left">(EXPERIMENTAL) Enable/Disable fake lag compensation for some hitscan weapons such as the Sniper Rifle.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_shake_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable player view shake during boss encounters.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_shake_enabled</td>
+<td align="right">255</td>
+<td align="left">Maximum frequency value of the shake. Should be a value between 1-255.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_shake_amplitude_max</td>
+<td align="right">5</td>
+<td align="left">Maximum amplitude value of the shake. Should be a value between 1-16.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_blink_rate</td>
+<td align="right">0.33</td>
+<td align="left">How long (in seconds) each bar on the player's Blink meter lasts.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_blink_holdtime</td>
+<td align="right">0.15</td>
+<td align="left">How long (in seconds) a player will stay in Blink mode when they blinks.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_ultravision_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable player Ultravision. This helps players see in the dark when their Flashlight is off or unavailable.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_ultravision_radius_red</td>
+<td align="right">512.0</td>
+<td align="left">Radius of ultravision for playing team.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_ultravision_radius_blue</td>
+<td align="right">800.0</td>
+<td align="left">Radius of ultravision for waiting team.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_nightvision_radius</td>
+<td align="right">400.0</td>
+<td align="left">Radius of nightvision for playing team.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_ultravision_brightness</td>
+<td align="right">-4</td>
+<td align="left">Brightness of ultravision, should be between -10 and -4.</td>
+</tr>
+<tr>
+<td align="left">sf2_player_flashlight_isnightvision</td>
+<td align="right">0</td>
+<td align="left">Enable/Disable flashlight replacement with nightvision.</td>
+</tr>
+<tr>
+<td align="left">sf2_ghostmode_no_tolerance</td>
+<td align="right">0</td>
+<td align="left">If set on 1, it will instant kick out the client of the Ghost mode if the client has timed out.</td>
+</tr>
+<tr>
+<td align="left">sf2_ghostmode_check_connection</td>
+<td align="right">1</td>
+<td align="left">Checks a player's connection while in Ghost Mode. If the check fails, the client is booted out of Ghost Mode and the action and client's SteamID is logged in the main SF2 log.</td>
+</tr>
+<tr>
+<td align="left">sf2_ghostmode_connection_tolerance</td>
+<td align="right">5.0</td>
+<td align="left">If sf2_ghostmode_check_connection is set to 1 and the client has timed out for at least this amount of time, the client will be booted out of Ghost Mode.</td>
+</tr>
+<tr>
+<td align="left">sf2_20dollarmode</td>
+<td align="right">0</td>
+<td align="left">Enable/Disable $20 mode.</td>
+</tr>
+<tr>
+<td align="left">sf2_maxplayers</td>
+<td align="right">5</td>
+<td align="left">The maximum amount of players that can be in one round. The map will override this value if it has a custom players amount value.</td>
+</tr>
+<tr>
+<td align="left">sf2_maxplayers_override</td>
+<td align="right">-1</td>
+<td align="left">Overrides the maximum amount of players that can be in one round.(This will overrode map's value)</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_enabled</td>
+<td align="right">1</td>
+<td align="left">Enable/Disable anti-camping system for playing team.</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_maxstrikes</td>
+<td align="right">4</td>
+<td align="left">How many 5-second intervals players are allowed to stay in one spot before he/she is forced to suicide.</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_strikeswarn</td>
+<td align="right">2</td>
+<td align="left">The amount of strikes left where the player will be warned of camping.</td>
+</tr>
+<tr>
+<td align="left">sf2_exitcamping_allowedtime</td>
+<td align="right">25.0</td>
+<td align="left">The amount of time a player can stay near the exit before being flagged as camper.</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_mindistance</td>
+<td align="right">128.0</td>
+<td align="left">Every 5 seconds the player has to be at least this far away from his last position 5 seconds ago or else he/she'll get a strike.</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_no_strike_sanity</td>
+<td align="right">0.1</td>
+<td align="left">The camping system will NOT give any strikes under any circumstances if the players's Sanity is missing at least this much of his maximum Sanity (max is 1.0).</td>
+</tr>
+<tr>
+<td align="left">sf2_anticamping_no_strike_boss_distance</td>
+<td align="right">512.0</td>
+<td align="left">The camping system will NOT give any strikes under any circumstances if the player is this close to a boss (ignoring LOS).</td>
+</tr>
+<tr>
+<td align="left">sf2_boss_main</td>
+<td align="right">slenderman</td>
+<td align="left">The name of the main boss (its profile name, not its display name).</td>
+</tr>
+<tr>
+<td align="left">sf2_boss_profile_override</td>
+<td align="right"></td>
+<td align="left">Overrides which boss will be chosen next. Only applies to the first boss being chosen.</td>
+</tr>
+<tr>
+<td align="left">sf2_difficulty</td>
+<td align="right">1</td>
+<td align="left">Difficulty of the game. 1 = Normal, 2 = Hard, 3 = Insane.</td>
+</tr>
+<tr>
+<td align="left">sf2_specialround_mode</td>
+<td align="right">0</td>
+<td align="left">0 = Special Round resets on next round, 1 = Special Round keeps going until all players have played (not counting spectators, recently joined players, and those who reset their queue points during the round)</tr>
+<tr>
+<td align="left">sf2_specialround_forceenable</td>
+<td align="right">-1</td>
+<td align="left">Sets whether a Special Round will occur on the next round or not.</tr>
+<tr>
+<td align="left">sf2_specialround_forcetype</td>
+<td align="right">-1</td>
+<td align="left">Sets the type of Special Round that will be chosen on the next Special Round. Set to -1 to let the game choose.</tr>
