@@ -1,96 +1,173 @@
-Welcome to the Slender-Fortress-New-Versions wiki!
+Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, and information will be located here
 
-Note: this wiki is an updated copy from the old one.
+<h2>Tutorials:</h2>
 
-This tutorial will help guide you through the steps in installing the Slender Fortress gamemode files, including the SourceMod files, required extensions, and extracting the models and materials.
+[Setting up a Slender Fortress server](https://github.com/Benoist3012/Slender-Fortress-New-Versions/wiki/Setting-up-a-Slender-Fortress-server)
 
-This tutorial will assume that you have already had at least some experience in installing files into servers.
+<h2>Useful links:</h2>
 
-# **Step one: Installing the plugin**
-**Extensions**
+[List of console commands and variables](https://github.com/Benoist3012/Slender-Fortress-New-Versions/wiki/List-of-console-commands-and-variables)
 
-Before anything, Slender Fortress does require a fairly short number of extensions. Make sure that your server has each of these extensions updated and running, or else Slender Fortress will not run!
+[List of map entities](https://github.com/KitRifty/slender-fortress/wiki/List-of-map-entities)
 
-* [TF2Items](https://builds.limetech.org/?p=tf2items)
-* [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
-* [SourcePawn Navmesh](https://github.com/Benoist3012/sourcepawn-navmesh)
-* [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
-* (Optional)[SteamWorks(recommanded)](http://users.alliedmods.net/~kyles/builds/SteamWorks/) OR [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630) -Installing this extension will override the game description to "Slender Fortress" in server browser.
-* (Optional)[Send Proxy Manager](https://github.com/akowald/sendproxy/releases) - Installing this extension will remove the "jelly" movements if you are inside of the boss's hitbox.
+[Frequently asked questions](https://github.com/KitRifty/slender-fortress/wiki/FAQ)
 
-**Plugin files**
+<h2>Download links:</h2>
 
-Download the plugin files from the latest release [here](https://github.com/Benoist3012/Slender-Fortress-New-Versions/releases), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
+[Plugin file](https://github.com/Benoist3012/Slender-Fortress-New-Versions/releases)
 
-## **Step two: Custom content**
+[Required content pack (includes files for fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398)
 
-**Models, materials, and sounds**
+[Map pack (for your game server and/or client)](http://www.mediafire.com/download/btcqep5759h8vys/sf2_maps.zip)
 
-Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398) and [here](https://www.dropbox.com/s/n59uvn2dq0400q3/sf2_0.3.2models.zip?dl=0). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
+[Map pack (for your fast download server)](http://www.mediafire.com/download/mu0xb5hrr5g2otg/sf2_maps_fastdl.zip)
 
-By now it should look something similar to this:
-![](https://camo.githubusercontent.com/775583878e1880e800f43b729748b1f207432c84/687474703a2f2f692e696d6775722e636f6d2f53327262556f312e706e67)
+<h2>Bonus content:</h2>
 
-If asked to replace, select Yes.
+[Slendyclaws - XMAS SLENDER (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Slender_XMAS.rar)
 
-If you have a fast download server, go back into the .zip file and this time, open up the "fastdl" folder. Then, upload the files onto your fast download server. The directory names inside the "fastdl" folder should already tell you where they need to go.
+<hr>
 
-**Maps**
+[Amnesia Grunt Boss (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/grunt.rar)
 
-After the models, materials, and the sounds, the maps come next. Because of the large size of the majority of the maps, the "gameserver" and the "fastdl" folders of the maps have been separated into two different .zip files.
+[Amnesia's Suitor (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Suitor.rar)
 
-Extract the maps from here onto your game server, and extract the maps from [here](http://www.mediafire.com/download/btcqep5759h8vys/sf2_maps.zip) onto your fast download server. Download the ones that you need and extract them to their correct directories.
+[Cellars B4A Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_cellars_b4a.rar)
 
-**NOTE: IN ORDER FOR SF2 TO PROPERLY RUN YOUR MAP MUST HAVE A .NAV FILE!**
+[Amnesia Brute &amp; The Manor (courtesy of Glubbable & Burnout6010)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Brute.rar)
 
-When all of that is done, it's time to move on to the final step: preparing the server files themselves.
+<hr>
 
-### **Step three: Server preparation**
+[Cry of Fear's Sawrunner (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Sawrunner.rar)
 
-So you've installed the server plugin files and the custom content and everything, but now you have to configure your server to actually work with the plugin itself.
+[Cry of Fear's Simon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Simon.rar)
 
-First of all, [please read the list of commands and console variables](https://github.com/KitRifty/slender-fortress/wiki/List-of-console-commands-and-variables ). You can set console variables to certain values upon map change by entering them into your "cfg/server.cfg" file.
+<hr>
 
-All of the plugin files should already be placed in their correct directories when you extracted them from the .zip file, so there's no need to start moving them around. In addition, all of the Slender Fortress configurations and boss profiles packed in the .zip file should already work as it is right now.
+[Doom's Hellknight (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Hellknight.rar)
 
-Now secondly, make sure that you have set up a map cycle specifically for Slender Fortress. If you already know how to do this, then you can skip the section below. If not, then more instructions for you.
+[Doom's Guardian (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Guardian.rar)
 
-**Setting up the map cycle**
+[Hellfire B1A update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_hellfire_b1a.rar)
 
-Create a new text document in your game server folder called "mapcycle_sf2.txt". Open up the blank text file and enter in the map file name of the first map you want on the cycle. Then make a new line and start typing in the second map you want to be in the map cycle. After some typing, it should look something like this:
+<hr>
 
-![](https://camo.githubusercontent.com/9ba3cdd7348b575082c690632002bce9013f5579/687474703a2f2f692e696d6775722e636f6d2f52713147534a682e706e67)
+[Outlast Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast.rar)
 
-Save the file, then go into your "cfg/" folder, then open up your "server.cfg" file. If there already is a line that starts with "mapcyclefile", replace it with this line, or if no such line exists, insert it on a new line at the end of the file:
+[Abandoned B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_abandoned_b2.rar)
 
-`#!
-mapcyclefile mapcycle_sf2.txt`
+[Outlast Update - Part 2 (courtesy of Glubbableà)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast_Part_2.rar)
 
-And that should be it for the map cycle!
+[The Ward B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_ward_b2.rar)
 
-One more thing, make sure that your maps have their associated .nav files in the maps folder, and NOT in a folder in custom. The NavMesh plugin (which is required for SF2) can only read .nav files if extracted and placed in the maps folder.
+<hr>
 
-Though, sometimes TF2 updates can actually "break" some parts of the gamemode, resulting in repeating crashes or unintentional "features." In most of these cases, you might have to update Slender Fortress's gamedata.
+[Killing Floor Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Killing%20Floor.rar)
 
-**Gamedata maintenance**
+<hr>
 
-Because Slender Fortress uses its own gamedata, it is susceptible to breaking on TF2 updates that change the offsets/signatures around, rendering the offsets/signatures you have unusable. If in the case that this does happen (which will be fairly obvious), thanks to open an issue in the report section, or [contact me on Steam](http://steamcommunity.com/id/Benoist3012).
-The mod will print you an error on the server console if one of these offsets/signatures break.
+[Containment Breach Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Containment_Breach.rar)
 
-Offsets:
-* CTFPlayer::WantsLagCompensationOnEntity
-* CTFPlayer::EquipWearable
-* CBaseEntity::ShouldTransmit
+<hr>
 
-Signatures:
-* CTFPlayer::PlaySpecificSequence
-* CBaseTrigger::PointIsWithin
+[Five Rounds at Freddys Update (courtesy of Glubbable)
+(Version B4 Update)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Five%20Nights%20at%20Freddy%20B4.rar)
 
-(Actually CTFPlayer::WantsLagCompensationOnEntity is used for pvp's collision so if a day it breaks just turn on off the pvp cvar collision)
-If you know how to do it you can update the offsets with this [website](https://asherkin.github.io/vtable/)
-. Sadly if a signature is broken, you have to open an issue or contact me on [steam](http://steamcommunity.com/id/Benoist3012).
-#### **Conclusion**
+[Five Rounds at Freddys 2 Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/FNAF2.rar)
 
-And that's all there is to it! You can add in additional plugins along with Slender Fortress if you want to spice up some fun in the BLU team, add visual enhancements, or some other things you think would be necessary. The gamemode should be playable right out of the box, so once your server is up and running, change it to a Slender Fortress map and everything else should flow from there.
+<hr>
 
-Thanks for downloading!
+[Glubs Boss Pack (29/08/2014)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2_Boss_Pack_29_08_2014.rar)
+
+[TF2 Boss Pack (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/TF2.rar)
+
+[Tyrpo (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Tyrpo.rar)
+
+[Villar (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villar.rar)
+
+[BEN Drowned (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/BEN.rar)
+
+[Easter Bunny (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bunny.rar)
+
+[Bombinomicon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bombinomicon.rar)
+
+[Villager (courtesy of Lunar Republic Gaming](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villager.rar?pk=468614)
+
+<h2>Optional content:</h2>
+
+[Glubbable's Halloween Maps](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_sf2_server_h_maps.rar)
+
+These maps are for halloween, it is recommended to set these up with a seperate mapcycle file so you can switch back to a normal rotation afterwards. These maps are identical to their counter parts but with visual & sound changes.
+
+[Glubbable's Map Pack](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_maps_2014.rar)
+
+While the main map pack isn't always updated, its best to check this pack just incase any maps haven't been included yet, rather than having to redownload the whole thing, this includes all of my latest maps atm.
+
+[No Exit B1A (Remake of Narry's Noexit)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_noexit_b1a.rar)
+
+[Sector Six B1B (Incase you don't want to redownload the hellknight pack)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sector_six_b1b.rar)
+
+[Forgotten Tomb B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_forgotten_tomb_b2.rar)
+
+[Frost Run B4](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_frost_run_b4.rar)
+
+[Sewer Resurrection](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sewer_b1a.rar)
+
+[Claustrophobia](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_claustrophobia_b1.rar)
+
+[Swamp V3](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_swamp_v3.rar)
+
+[Lockers B5](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_lockers_b5a.rar)
+
+[Sanatorium B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sanatorium_b2.rar)
+
+[Atomics B4A](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b4a.rar)
+
+[Gutters B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_gutters_b2b.rar)
+
+[4Way V3 Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_4way_v3_fix.rar)
+
+[Abyss R1](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_r1.rar)
+
+[Asylum Redux Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_asylum_redux_fix.rar)
+
+[Mansion B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_mansion_b2b.rar)
+
+<h2>Special thanks:</h2>
+
+**Mark J. Hadley (AgentParsec)** - for the entire concept of Slender itself, of course! And the static sound effects and ambient music as well.
+
+**Marc Steene** - for the default intro music.
+
+**Jason278** - for creating the page models.
+
+**Mammoth Mogul** - for being a _GREAT_ test subject.
+
+**Egosins**- for setting up couple of servers to help get this going.
+
+**Narry Gewman** - for importing a Slender Man model and creating the map _slender_noexit_.
+
+**Somberguy** - for providing suggestions and support.
+
+**Omi-Box** - for providing suggestions, support, and lots of custom content such as creating the custom skin for the Rake. Also created the maps _slender_asylum_redux and <em>slender_cry_of_fear_!
+
+**Simply Delicious** - for the AWESOME camera overlays and working on the maps: _The Abyss, Hellfire, SCP-087-B, The Ward, Abandoned, Elementary, & Sanatorium_!
+
+**Glubbable** - for providing suggestions, support, and offered to help test out Slender Fortress outside of NLR. Also for working on a _TON_ of maps, which are: _Abandoned, Alpha Complex, Atomics, Cellars, Claustrophobia, Elementary, Forgotten Tomb, Frost Run, Gutters, Hellfire, Lobbys, Lockers, Noexit Remake, Sanatorium, SCP_087_B, Sector Six, Sewer, The Ward & Weepers!_
+
+Alphonse - for providing the Christmas Slender & Villar
+
+And to all the people who volunteered to test this out from the beginning:
+
+<ul>
+<li><strong>Tofu</strong></li>
+<li><strong>Ace-Dashie</strong></li>
+<li><strong>Hobbes</strong></li>
+<li><strong>Diskein</strong></li>
+<li><strong>111112oo</strong></li>
+<li><strong>Incoheriant Chipmunk</strong></li>
+<li><strong>Shrow</strong></li>
+<li><strong>Liquid Vita</strong></li>
+<li><strong>Pinkle D Lies</strong></li>
+<li><strong>Ultimatefry</strong></li>
+</ul>
