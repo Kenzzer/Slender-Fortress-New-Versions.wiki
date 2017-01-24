@@ -392,3 +392,63 @@ The following contents are console variables, which means they cannot be entered
 <td align="left">sf2_specialround_forcetype</td>
 <td align="right">-1</td>
 <td align="left">Sets the type of Special Round that will be chosen on the next Special Round. Set to -1 to let the game choose.</tr>
+<tr>
+<td align="left">sf2_specialround_interval</td>
+<td align="right">5</td>
+<td align="left">If this many rounds are completed, the next round will be a Special Round.</tr>
+<tr>
+<td align="left">sf2_newbossround_mode</td>
+<td align="right">0</td>
+<td align="left">0 = boss selection will return to normal after the boss round, 1 = the new boss will continue being the boss until all players in the server have played against it (not counting spectators, recently joined players, and those who reset their queue points during the round).</tr>
+<tr>
+<td align="left">sf2_newbossround_interval</td>
+<td align="right">3</td>
+<td align="left">If this many rounds are completed, the next round's boss will be randomly chosen, but will not be the main boss.</tr>
+<tr>
+<td align="left">sf2_newbossround_forceenable</td>
+<td align="right">-1</td>
+<td align="left">Sets whether a new boss will be chosen on the next round or not. Set to -1 to let the game choose.</tr>
+<tr>
+<td align="left">sf2_timelimit_default</td>
+<td align="right">300</td>
+<td align="left">The time limit of the round. Maps can change the time limit.</tr>
+<tr>
+<td align="left">sf2_timelimit_escape_default</td>
+<td align="right">90</td>
+<td align="left">The time limit to escape. Maps can change the time limit.</tr>
+<tr>
+<td align="left">sf2_time_gain_page_grab</td>
+<td align="right">12</td>
+<td align="left">The time gained from grabbing a page. Maps can change the time gain amount.</tr>
+<tr>
+<td align="left">sf2_warmupround</td>
+<td align="right">1</td>
+<td align="left">Enables/disables Warmup Rounds after the "Waiting for Players" phase.</tr>
+<tr>
+<td align="left">sf2_warmupround_num</td>
+<td align="right">1</td>
+<td align="left">Sets the amount of Warmup Rounds that occur after the "Waiting for Players" phase.</tr>
+<tr>
+<td align="left">sf2_player_proxy_waittime</td>
+<td align="right">35</td>
+<td align="left">How long (in seconds) after a player was chosen to be a Proxy must the system wait before choosing him again.</tr>
+<tr>
+<td align="left">sf2_player_proxy_ask</td>
+<td align="right">0</td>
+<td align="left">Set to 1 if the player can choose before becoming a Proxy, set to 0 to force.</tr>
+<tr>
+<td align="left">sf2_halfzatoichi_healthgain</td>
+<td align="right">20</td>
+<td align="left">How much health should be gained from killing a player with the Half-Zatoichi? Set to -1 for default behavior.</tr>
+<tr>
+<td align="left">sf2_player_infinite_sprint_override</td>
+<td align="right">-1</td>
+<td align="left">1 = infinite sprint, 0 = never have infinite sprint, -1 = let the game choose.</tr>
+<tr>
+<td align="left">sf2_player_infinite_flashlight_override</td>
+<td align="right">-1</td>
+<td align="left">1 = infinite flashlight, 0 = never have infinite flashlight, -1 = let the game choose.</tr>
+<tr>
+<td align="left">sf2_player_infinite_blink_override</td>
+<td align="right">0</td>
+<td align="left">1 = infinite blink, 0 = never have infinite blink, -1 = let the game choose.</tr>
