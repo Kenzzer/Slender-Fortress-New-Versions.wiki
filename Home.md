@@ -8,7 +8,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [List of console commands and variables](https://github.com/Benoist3012/Slender-Fortress-New-Versions/wiki/List-of-console-commands-and-variables)
 
-[List of map entities](https://github.com/KitRifty/slender-fortress/wiki/List-of-map-entities)
+[List of map entities](https://github.com/Benoist3012/Slender-Fortress-New-Versions/wiki/List-of-map-entities)
 
 [Frequently asked questions](https://github.com/KitRifty/slender-fortress/wiki/FAQ)
 
