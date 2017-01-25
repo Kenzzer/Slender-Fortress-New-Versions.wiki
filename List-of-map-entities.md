@@ -106,7 +106,7 @@ Message shown when you need to escape.
 
 Tells the SF2 gamemode that this map supports custom escape music. If placed on the map, the game will stop the page music and start playing the escape music.
 
-<h1>Bosses And Mechanics</h1>
+<h1>Bosses and their mechanics</h1>
 
 <h3>sf2_boss_override_(name) (info_target)</h3>
 
