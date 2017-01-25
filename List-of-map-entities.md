@@ -106,13 +106,17 @@ Message shown when you need to escape.
 
 Tells the SF2 gamemode that this map supports custom escape music. If placed on the map, the game will stop the page music and start playing the escape music.
 
-<h1>Bosses</h1>
+<h1>Bosses And Mechanics</h1>
 
 <h3>sf2_boss_override_(name) (info_target)</h3>
 
 Forces what the first boss will be per round. Replace (name) with the <em>profile</em> name of the boss you want (not the name defined by the "name" keyvalue in your boss profile).
 
 **NOTE: IF YOU SPAWN THIS ONLY THE BOSS YOU SET WILL SPAWN!**
+
+<h3>sf2_nav_interface (tf_point_nav_interface)</h3>
+
+Place this entity into your map, and send the "RecomputeBlockers" input whenever you open a non automatic door (not linked to a trigger brush, such as the floodgate on slender_underground), or you disable a brush that was previously blocking an area ect... That interface recomputes the block tag on all nav areas, this is important to use so the boss path creation doesn't screw up your map.
 
 <h1>PvP Arena</h1>
 
