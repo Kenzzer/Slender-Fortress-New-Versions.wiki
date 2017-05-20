@@ -173,6 +173,7 @@ If in doubt about the parameters of a command while in-game, simply type in only
 </tr>
 </tbody>
 </table>
+
 ## Console variables (Cvars)
 The following contents are console variables, which means they cannot be entered as commands in the console or the chat. They have to be either set in the server console, or by using the sm_cvar command.
 
