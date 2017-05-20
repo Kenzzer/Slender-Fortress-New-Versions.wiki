@@ -11,7 +11,7 @@ If in doubt about the parameters of a command while in-game, simply type in only
 <tr>
 <th align="left">Name</th>
 <th align="left">Arguments</th>
-<th align="center"><a href="https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels">Acess</a></th>
+<th align="center"><a href="https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels">Access</a></th>
 <th align="left">Description</th>
 </tr>
 </thead>
