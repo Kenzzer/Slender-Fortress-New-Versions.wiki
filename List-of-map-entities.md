@@ -117,6 +117,7 @@ Forces what the first boss will be per round. Replace (name) with the <em>profil
 <h3>sf2_nav_interface (tf_point_nav_interface)</h3>
 
 Place this entity into your map, and send the "RecomputeBlockers" input whenever you open a non automatic door (not linked to a trigger brush, such as the floodgate on slender_underground), or you disable a brush that was previously blocking an area ect... That interface recomputes the block tag on all nav areas, this is important to use so the boss path creation doesn't screw up your map.
+In order to use it properly, open your closed door, whatever blocks the way to a new area, and then send the input "RecomputeBlockers" 5 times with 1 second between each input.
 
 <h1>PvP Arena</h1>
 
