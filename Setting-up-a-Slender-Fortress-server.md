@@ -22,7 +22,7 @@ Download the plugin files from the latest release [here](https://github.com/Beno
 
 **Models, materials, and sounds**
 
-Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398) and [here](https://www.dropbox.com/s/n59uvn2dq0400q3/sf2_0.3.2models.zip?dl=0). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
+Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398) and [here](https://www.dropbox.com/s/3ojkurhon764oe4/sf2_0.3.2models.zip?dl=1). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
 
 By now it should look something similar to this:
 ![](https://camo.githubusercontent.com/775583878e1880e800f43b729748b1f207432c84/687474703a2f2f692e696d6775722e636f6d2f53327262556f312e706e67)
