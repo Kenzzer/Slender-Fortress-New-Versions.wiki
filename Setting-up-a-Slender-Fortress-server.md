@@ -3,15 +3,20 @@ This tutorial will help guide you through the steps in installing the Slender Fo
 This tutorial will assume that you have already had at least some experience in installing files into servers.
 
 # **Step one: Installing the plugin**
+**Operating System**
+
+Currently, SF2 is only supported for Linux. As a result, game servers need to be running on a Linux based OS such as Ubuntu or Debian (recommended) in order to run the gamemode. For Windows, self gamedata maintenance is required, hence the lack of support for the time being.
+
 **Extensions**
 
 Before anything, Slender Fortress does require a fairly short number of extensions. Make sure that your server has each of these extensions updated and running, or else Slender Fortress will not run!
 
-* [TF2Items](https://builds.limetech.org/?p=tf2items)
+* [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
+* [TF2 Items](https://builds.limetech.org/?p=tf2items)
 * [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
 * [SourcePawn Navmesh](https://github.com/Benoist3012/sourcepawn-navmesh)
-* [TF2 Attributes](https://github.com/FlaminSarge/tf2attributes)
-* (Optional)[SteamWorks(recommanded)](http://users.alliedmods.net/~kyles/builds/SteamWorks/) OR [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630) -Installing this extension will override the game description to "Slender Fortress" in server browser.
+* [Collision Hook](https://forums.alliedmods.net/showthread.php?t=197815)(Requires self gamedata maintenance)
+* (Optional)[SteamWorks (recommanded)](http://users.alliedmods.net/~kyles/builds/SteamWorks/) OR [SteamTools](https://forums.alliedmods.net/showthread.php?t=170630) - Installing this extension will override the game description to "Slender Fortress" in server browser.
 * (Optional)[Send Proxy Manager](https://github.com/akowald/sendproxy/releases) - Installing this extension will remove the "jelly" movements if you are inside of the boss's hitbox.
 
 **Plugin files**
@@ -42,7 +47,6 @@ Extract the maps from here onto your game server, and extract the maps from [her
 When all of that is done, it's time to move on to the final step: preparing the server files themselves.
 
 ### **Step three: Server preparation**
-
 So you've installed the server plugin files and the custom content and everything, but now you have to configure your server to actually work with the plugin itself.
 
 First of all, [please read the list of commands and console variables](https://github.com/KitRifty/slender-fortress/wiki/List-of-console-commands-and-variables ). You can set console variables to certain values upon map change by entering them into your "cfg/server.cfg" file.
@@ -52,7 +56,6 @@ All of the plugin files should already be placed in their correct directories wh
 Now secondly, make sure that you have set up a map cycle specifically for Slender Fortress. If you already know how to do this, then you can skip the section below. If not, then more instructions for you.
 
 **Setting up the map cycle**
-
 Create a new text document in your game server folder called "mapcycle_sf2.txt". Open up the blank text file and enter in the map file name of the first map you want on the cycle. Then make a new line and start typing in the second map you want to be in the map cycle. After some typing, it should look something like this:
 
 ![](https://camo.githubusercontent.com/9ba3cdd7348b575082c690632002bce9013f5579/687474703a2f2f692e696d6775722e636f6d2f52713147534a682e706e67)
