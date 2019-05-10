@@ -16,7 +16,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Plugin file](https://github.com/Benoist3012/Slender-Fortress-New-Versions/releases)
 
-[Required content pack (includes files for fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398)
+[Required content pack (includes files for fast download server)](https://www.dropbox.com/s/svkmynl1s2rk5zv/sf2%20custom%20content.7z?dl=0)
 
 [Main Map Pack 1](https://www.dropbox.com/s/wliv3dl8byg8d4e/page_maps_part1.7z)
 
